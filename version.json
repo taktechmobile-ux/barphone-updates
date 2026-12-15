@@ -1,6 +1,6 @@
 {
- "version": "3.7.5",
- "notes": "تسویه زودهنگام: ۱۰۰٪ یعنی حذف کل سود باقی‌مانده؛ رم کنار حافظه؛ ماندن انتخاب‌ها بعد از جستجو؛ تغییر قیمت گروهی",
+ "version": "3.7.6",
+ "notes": "IMEI هر دستگاه، درصد سود هر دسته، بدهی و بدهکاران، یادآوری پرداخت آینده، انتخاب چندتایی، سبک‌تر شدن لیست‌ها",
  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/update.zip",
- "sha256": "4d2ad71d4542023b9c96e47289f6baf2db00d6fdf442770d26c5e848c2aac1d6"
+ "sha256": "42b43c53e8abe43043d5b1434d6dd324102a6004347e2c4ea9626e573cc0638c"
 }
