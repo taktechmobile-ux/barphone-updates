@@ -1,6 +1,6 @@
 {
- "version": "3.7.8",
- "notes": "ورود IMEI ردیف‌به‌ردیف با اسکن و اعتبارسنجی",
+ "version": "3.7.9",
+ "notes": "جستجوی کامل چک، انتخاب چندتایی قرارداد/مشتری، تاریخچه IMEI، اکسل بدهی و فاکتور خرید",
  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/update.zip",
- "sha256": "a62b09e216b42eec3b5ef6eb7ee2f638f8802703159279e14d41900a2906b10d"
+ "sha256": "8636b25dd29a0c6d7a237d827f9d87616bde35aa8d5f624ccfea618c5f96219c"
 }
