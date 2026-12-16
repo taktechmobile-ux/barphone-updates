@@ -1,6 +1,6 @@
 {
- "version": "3.8.0",
- "notes": "ظاهر جدید بدهی/فاکتور خرید، جدول افقی قراردادها، پیگیری امروز، پیامک، لیست خرید، مقایسه قیمت، چاپ بارکد و تنظیمات با امکانات جدید",
+ "version": "3.8.1",
+ "notes": "فاکتور خرید: پیش‌نویس/تعلیق/ثبت نهایی، قیمت فروش، چاپ بارکد اقلام، جستجوی کالاهای ناموجود، اصلاح متن بلند",
  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/update.zip",
- "sha256": "ca7c0c9bc931feb7a120d87efe250397e52ac3a9f4105063c55e0a24fc47db1b"
+ "sha256": "deaa6ea355d7bb5fcdea5467fdbc8129efa8c374627a02aa145c89712d9160b5"
 }
