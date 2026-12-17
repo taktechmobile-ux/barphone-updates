@@ -1,6 +1,6 @@
 {
- "version": "3.8.3",
- "notes": "فاکتور خرید: افزودن اقلام با اکسل (پیش‌نمایش، ویرایش کامل، ورود به انبار بعد از ثبت نهایی)",
+ "version": "3.8.4",
+ "notes": "فاکتور خرید: چیدمان بازتر، تسویه زیر اقلام، بارکد قابل ویرایش، جستجوی اقلام؛ رفع پرش فرم‌ها هنگام همگام‌سازی",
  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/update.zip",
- "sha256": "45c7feadc4dc5d42999f5db1827cca59909c0483c865bb2ce8acb9872e59c86e"
+ "sha256": "8767e689e7f5eee558bb3558604c5497c4c2d138c0dd966ca1a53ff5775ae9b5"
 }
