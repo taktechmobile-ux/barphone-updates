@@ -1,6 +1,6 @@
 {
- "version": "3.8.6",
- "notes": "چاپگر مشترک: اگر آدرس سیستم چاپگر‌دار عوض شود خودکار دوباره پیدا می‌شود",
+ "version": "3.8.7",
+ "notes": "چاپ اپل‌آیدی: اندازه دقیق A5 بدون کشیدگی",
  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/update.zip",
- "sha256": "4f373388a8ee2a7d2175e2d3e56c73b02d9aaa78f633d6ba13d93e93e7692ade"
+ "sha256": "8070028317b829fdb2ac045b6e81fcf0beddb80a34671c3cc3c0d516aade96d3"
 }
