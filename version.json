@@ -1,6 +1,6 @@
 {
- "version": "3.8.5",
- "notes": "فاکتور خرید: سررسید پرداخت با یادآوری در پیگیری، فیلتر اقلام، قیمت فروش از روی درصد سود، برگشت از خرید، چاپ کامل‌تر",
+ "version": "3.8.6",
+ "notes": "چاپگر مشترک: اگر آدرس سیستم چاپگر‌دار عوض شود خودکار دوباره پیدا می‌شود",
  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/update.zip",
- "sha256": "36318a887c126b5ce3942792cb1f8bdf1c7f676122e9d3967b0f9c23466f09ab"
+ "sha256": "4f373388a8ee2a7d2175e2d3e56c73b02d9aaa78f633d6ba13d93e93e7692ade"
 }
