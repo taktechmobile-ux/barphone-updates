@@ -1,6 +1,6 @@
 {
- "version": "3.8.7",
- "notes": "چاپ اپل‌آیدی: اندازه دقیق A5 بدون کشیدگی",
+ "version": "3.8.8",
+ "notes": "فاکتور خرید: فیلتر انبار، مشخصات زیر سرچ، دکمه IMEI؛ مبلغ جدای هر قسط؛ چاپ جدول اقساط شیک؛ حذف کادر IMEI اضافه",
  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/update.zip",
- "sha256": "8070028317b829fdb2ac045b6e81fcf0beddb80a34671c3cc3c0d516aade96d3"
+ "sha256": "3301e7677ef06bb8d2b6ed4d264b88867b650912f58b2f55454e8c8ca1a5861f"
 }
