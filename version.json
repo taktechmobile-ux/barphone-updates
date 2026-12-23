@@ -1,6 +1,6 @@
 {
- "version": "3.9.1",
- "notes": "فاکتور فروش: آیکون‌ها و منوی سه‌نقطه، وضعیت حساب مشتری؛ لیست خرید: پیشنهاد پرفروش‌ها؛ مشخصات کالا در انبار و لیست فاکتورها؛ تیک خودکار فروشنده",
+ "version": "3.9.2",
+ "notes": "جستجوی فاکتور خرید: حذف تکراری‌ها؛ هشدار قیمت نسبت به خرید قبلی",
  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/update.zip",
- "sha256": "9118cb7ecb533268d5324a0b7917ef778adcc3f8e12341ff3c570137621aa255"
+ "sha256": "a3b81a860c1cc0e86ce2773ab403b9534a2a5ab35b7f6c8d98432d9dc9c08481"
 }
