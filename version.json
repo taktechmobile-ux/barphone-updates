@@ -1,6 +1,6 @@
 {
- "version": "3.9.5",
- "notes": "پایگاه TAC داخلی: مشخصات دستگاه از روی IMEI بدون نیاز به ثبت",
+ "version": "3.9.6",
+ "notes": "مشخصات IMEI: حذف همتا و سوابق جستجو، جزئیات بیشتر، انتقال به انبارداری",
  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/update.zip",
- "sha256": "a3df302042f6a1630441dbf7e94c18a1f626d6b330ba67911ccbfe935b6b6077"
+ "sha256": "07c9f91d7c6410066488795be4cffe7aa3eba1e3279b5db8cda800a3ff65e54c"
 }
