@@ -1,6 +1,6 @@
 {
- "version": "3.9.3",
- "notes": "جلوگیری از کالای تکراری با IMEI، بخش کالای راکد، صفحه‌ی حرفه‌ای تاریخچه IMEI",
+ "version": "3.9.4",
+ "notes": "مشخصات دستگاه از روی IMEI (TAC)، اعتبارسنجی IMEI و راهنمای استعلام رجیستری همتا",
  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/update.zip",
- "sha256": "792d2aaf0e79a7426623ffd94a4db2997c0519c64400987b6a4724aceaf4d89c"
+ "sha256": "64cf639b771a6262b71320a6e96c278204ed24714794b399c626f6c96ef4f259"
 }
