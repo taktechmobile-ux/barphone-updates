@@ -1,6 +1,6 @@
 {
- "version": "3.9.2",
- "notes": "جستجوی فاکتور خرید: حذف تکراری‌ها؛ هشدار قیمت نسبت به خرید قبلی",
+ "version": "3.9.3",
+ "notes": "جلوگیری از کالای تکراری با IMEI، بخش کالای راکد، صفحه‌ی حرفه‌ای تاریخچه IMEI",
  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/update.zip",
- "sha256": "a3b81a860c1cc0e86ce2773ab403b9534a2a5ab35b7f6c8d98432d9dc9c08481"
+ "sha256": "792d2aaf0e79a7426623ffd94a4db2997c0519c64400987b6a4724aceaf4d89c"
 }
