@@ -1,6 +1,6 @@
 {
- "version": "3.9.4",
- "notes": "مشخصات دستگاه از روی IMEI (TAC)، اعتبارسنجی IMEI و راهنمای استعلام رجیستری همتا",
+ "version": "3.9.5",
+ "notes": "پایگاه TAC داخلی: مشخصات دستگاه از روی IMEI بدون نیاز به ثبت",
  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/update.zip",
- "sha256": "64cf639b771a6262b71320a6e96c278204ed24714794b399c626f6c96ef4f259"
+ "sha256": "a3df302042f6a1630441dbf7e94c18a1f626d6b330ba67911ccbfe935b6b6077"
 }
