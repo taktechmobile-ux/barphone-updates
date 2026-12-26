@@ -1,6 +1,6 @@
 {
- "version": "3.9.6",
- "notes": "مشخصات IMEI: حذف همتا و سوابق جستجو، جزئیات بیشتر، انتقال به انبارداری",
+ "version": "3.9.7",
+ "notes": "خواندن اطلاعات گوشی با کابل (آیفون/اندروید) با برنامه‌ی کمکی BarphoneDevice",
  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/update.zip",
- "sha256": "07c9f91d7c6410066488795be4cffe7aa3eba1e3279b5db8cda800a3ff65e54c"
+ "sha256": "c1854072a64d02f46229b9c56ce1fbe1fa454d3d9a8fe97713f8aeab0eb5b4f9"
 }
