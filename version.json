@@ -1,6 +1,6 @@
 {
- "version": "3.9.8",
- "notes": "پرسش هنگام خروج از وسط فاکتور، جستجوی IMEI در نوار بالا، منوی جدید، چاپ اپل‌آیدی A4/A5",
+ "version": "3.9.9",
+ "notes": "چاپ اپل‌آیدی: حالت A5 وسط A4 و تنظیم جابه‌جایی؛ منو",
  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/update.zip",
- "sha256": "ef2bc522f68792e8d11734ce8bdc64a50c184c1924cadf7420f52a7e193f6d7d"
+ "sha256": "acf4bd2c5b556614ef928703b2f276a67aa297ba8f8d818e51b10c42a93cb1c3"
 }
