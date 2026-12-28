@@ -1,6 +1,6 @@
 {
- "version": "4.0.0",
- "notes": "گزارش بررسی دستگاه، پیشنهاد خرید هوشمند، ارزش‌گذاری خرید کارکرده، اصلاح جستجوی بالا",
+ "version": "4.1.0",
+ "notes": "خرید کارکرده: اتصال کابل، پیشنهاد سیستم، پارت‌نامبر، چند کارت؛ فیلتر اندروید؛ ارزش‌گذاری از قیمت نو؛ رند اقساط و چک؛ اپل‌آیدی با رمز و ویرایش؛ برآورد IMEI",
  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/update.zip",
- "sha256": "13e6cad6267ed3e7a788bef3c94ac53980b04e22483c9bb73c7b727bba862098"
+ "sha256": "b974908bb0b9b847b10d7a3a3d60ab68a3bbd00b8efe1420008006eb8db9c979"
 }
