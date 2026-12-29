@@ -1,6 +1,6 @@
 {
- "version": "4.3.0",
- "notes": "خواندن کابل اجباری در فرم کارکرده + مشاهده مشخصات فنی ذخیره‌شده؛ کپی با کلیک؛ اندروید کامل‌تر؛ رنگ دقیق؛ تنظیمات اپل‌آیدی همگام",
+ "version": "4.3.1",
+ "notes": "اپل‌آیدی A5 قفل؛ خواندن کابل فقط آیفون اجباری؛ معاوضه با چی؛ رجیستر نشده",
  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/update.zip",
- "sha256": "c958d1f3c9310dd402e6b8a59d1c1da5f41cc81bf6e070412f6111932c9f3875"
+ "sha256": "ba132c6d4cb31bfcd37612b3709e2fdee07374b51545ac97727239ebd2db8c3f"
 }
