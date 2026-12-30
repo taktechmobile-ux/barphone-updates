@@ -1,0 +1,20 @@
+[
+ {
+  "version": "4.3.2",
+  "notes": "اپل‌آیدی A5 قفل؛ خواندن کابل فقط آیفون اجباری؛ معاوضه با چی؛ رجیستر نشده؛ رفع خطای فرم",
+  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/releases/4.3.2/update.zip",
+  "sha256": "d384e2215ad4c09adb83dd96c73ef99ea3d6ebc4826f014e9ab586f453ba829c"
+ },
+ {
+  "version": "4.3.1",
+  "notes": "اپل‌آیدی A5 قفل؛ خواندن کابل فقط آیفون اجباری؛ معاوضه با چی؛ رجیستر نشده",
+  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/releases/4.3.1/update.zip",
+  "sha256": "ba132c6d4cb31bfcd37612b3709e2fdee07374b51545ac97727239ebd2db8c3f"
+ },
+ {
+  "version": "4.3.0",
+  "notes": "خواندن کابل اجباری در فرم کارکرده + مشاهده مشخصات فنی ذخیره‌شده؛ کپی با کلیک؛ اندروید کامل‌تر؛ رنگ دقیق؛ تنظیمات اپل‌آیدی همگام",
+  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/releases/4.3.0/update.zip",
+  "sha256": "c958d1f3c9310dd402e6b8a59d1c1da5f41cc81bf6e070412f6111932c9f3875"
+ }
+]
