@@ -1,5 +1,11 @@
 [
  {
+  "version": "4.4.1",
+  "notes": "خواندن باتری آیفون مقاوم‌تر (چند روش + نمایش دلیل خطا)",
+  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/releases/4.4.1/update.zip",
+  "sha256": "4e818a82136fd22224b11f88d0d1ade5797f376058f6a03c842f1fa69f46866e"
+ },
+ {
   "version": "4.4.0",
   "notes": "خلاصه امروز؛ گزارش تأمین‌کنندگان؛ لغو برگشت از خرید؛ ایمپورت اکسل با برگشت فروخته‌شده‌ها؛ کادر تسویه پایین فاکتور؛ بازگشت به نسخه قبلی؛ اجرای خودکار برنامه گوشی",
   "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/releases/4.4.0/update.zip",
@@ -10,11 +16,5 @@
   "notes": "اپل‌آیدی A5 قفل؛ خواندن کابل فقط آیفون اجباری؛ معاوضه با چی؛ رجیستر نشده؛ رفع خطای فرم",
   "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/releases/4.3.2/update.zip",
   "sha256": "d384e2215ad4c09adb83dd96c73ef99ea3d6ebc4826f014e9ab586f453ba829c"
- },
- {
-  "version": "4.3.1",
-  "notes": "اپل‌آیدی A5 قفل؛ خواندن کابل فقط آیفون اجباری؛ معاوضه با چی؛ رجیستر نشده",
-  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/releases/4.3.1/update.zip",
-  "sha256": "ba132c6d4cb31bfcd37612b3709e2fdee07374b51545ac97727239ebd2db8c3f"
  }
 ]
