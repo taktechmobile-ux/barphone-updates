@@ -1,6 +1,6 @@
 {
- "version": "4.5.0",
- "notes": "نمایشگر مشتری روی تبلت (Safari، بدون اینترنت)؛ لیست خرید مرتب‌تر",
+ "version": "4.6.0",
+ "notes": "مدیریت تبلت (پیش‌نمایش زنده، رسانه، تم، لوگو، تایید مشتری)؛ دکمه مشاهده در تبلت داخل فاکتور؛ چیدمان جدید پایین فاکتور",
  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/update.zip",
- "sha256": "d814ef4522fec852a1884d5a88387e67e8f5e21734f892d9c825913ba3ade669"
+ "sha256": "6ee09258419e8d5a134e3186130cd47ce1c4641ff82383617e3fa50c81566baf"
 }

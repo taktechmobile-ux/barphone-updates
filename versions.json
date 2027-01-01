@@ -1,5 +1,11 @@
 [
  {
+  "version": "4.5.0",
+  "notes": "نمایشگر مشتری روی تبلت (Safari، بدون اینترنت)؛ لیست خرید مرتب‌تر",
+  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/releases/4.5.0/update.zip",
+  "sha256": "d814ef4522fec852a1884d5a88387e67e8f5e21734f892d9c825913ba3ade669"
+ },
+ {
   "version": "4.4.1",
   "notes": "خواندن باتری آیفون مقاوم‌تر (چند روش + نمایش دلیل خطا)",
   "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/releases/4.4.1/update.zip",
@@ -10,11 +16,5 @@
   "notes": "خلاصه امروز؛ گزارش تأمین‌کنندگان؛ لغو برگشت از خرید؛ ایمپورت اکسل با برگشت فروخته‌شده‌ها؛ کادر تسویه پایین فاکتور؛ بازگشت به نسخه قبلی؛ اجرای خودکار برنامه گوشی",
   "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/releases/4.4.0/update.zip",
   "sha256": "447e53b8cd4da2a959ec2669fcee2c64ef32f39281efd603a99488695b02bd21"
- },
- {
-  "version": "4.3.2",
-  "notes": "اپل‌آیدی A5 قفل؛ خواندن کابل فقط آیفون اجباری؛ معاوضه با چی؛ رجیستر نشده؛ رفع خطای فرم",
-  "url": "https://raw.githubusercontent.com/taktechmobile-ux/barphone-updates/main/releases/4.3.2/update.zip",
-  "sha256": "d384e2215ad4c09adb83dd96c73ef99ea3d6ebc4826f014e9ab586f453ba829c"
  }
 ]
